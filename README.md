@@ -5,13 +5,15 @@
 We reprove Mathar's conjectured recurrence for n >= 3 (OEIS A165433, revision 17, third Formula, 14 November 2011) using the elimination in the 6 November 2026 Trureturing proof (lines 71–132) and the 28 November 2026 Claude Code proof credited by Open Math Agents to the agchua account (lines 10–88). For Benaoum's h-Fibonacci numbers with h=2, the same elimination gives a recurrence that keeps any rational second parameter fixed. For the original sequence a Gaussian integral recovers the correction 121/(192 sqrt(n)) displayed by Kotesovec and gives the next term 16561/(73728 n) with relative error O(n^(-3/2)). Using Barry's transform and weighted paths, we derive the two continued fractions and the Hankel product recorded in A165433.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25854493](https://doi.org/10.5281/zenodo.25854493)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25854492](https://doi.org/10.5281/zenodo.25854492)
 - License: CC-BY-4.0
 - Version: 5
 - Mathesis record: [mathar-2011-a165433-recurrence](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mathar-2011-a165433-recurrence?version=5)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2027). A sharper asymptotic for Benaoum's h-Fibonacci numbers in Mathar's recurrence conjecture. Mathesis, version 5. https://mathesis-omega-research.apps.chrono-ai.fun/papers/mathar-2011-a165433-recurrence?version=5
+Haobo Ma, Wenlin Zhang (2027). A sharper asymptotic for Benaoum's h-Fibonacci numbers in Mathar's recurrence conjecture. Mathesis, version 5. https://doi.org/10.5281/zenodo.25854493
 
 ## Statement progress
 
