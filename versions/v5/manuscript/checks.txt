@@ -1,0 +1,6 @@
+Factorial sum: 801 terms agree with the OEIS table (n=0..800).
+Mathar recurrence: 798 zero residuals (n=3..800).
+Parameterized recurrence: 390 zero residuals (n=3..80; r=-4,-2/3,0,1/2,3).
+Both continued fractions: 81 coefficients agree (n=0..80).
+Hankel determinants: orders 1..12 agree with the factorial products.
+Gaussian moments through degree 6 give corrections 121/192 and 16561/73728.

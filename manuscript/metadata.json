@@ -1,0 +1,23 @@
+{
+  "id": "mathar-2011-a165433-recurrence",
+  "revision": 5,
+  "problem_ids": [
+    "mathar-2011-a165433-recurrence"
+  ],
+  "topic": "Mathar's conjectured four-term recurrence for the transform of double factorials",
+  "title": "A sharper asymptotic for Benaoum's h-Fibonacci numbers in Mathar's recurrence conjecture",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We reprove Mathar's conjectured recurrence for n >= 3 (OEIS A165433, revision 17, third Formula, 14 November 2011) using the elimination in the 6 November 2026 Trureturing proof (lines 71–132) and the 28 November 2026 Claude Code proof credited by Open Math Agents to the agchua account (lines 10–88). For Benaoum's h-Fibonacci numbers with h=2, the same elimination gives a recurrence that keeps any rational second parameter fixed. For the original sequence a Gaussian integral recovers the correction 121/(192 sqrt(n)) displayed by Kotesovec and gives the next term 16561/(73728 n) with relative error O(n^(-3/2)). Using Barry's transform and weighted paths, we derive the two continued fractions and the Hankel product recorded in A165433.",
+  "summary": "Mathar's recurrence holds for n >= 3. The Lean proofs cover the rational factorial sum at r=1. The Gaussian integral and expansion, fixed-parameter extension to Benaoum's family, continued fractions and Hankel determinant have written proofs. Finite comparisons with Greubel's table cover n=0 through 800.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/03150b25ffad5ced1bebdca2efc8c05b484c1eca/D5/S1/Recurrence/MatharA165433.lean"
+}

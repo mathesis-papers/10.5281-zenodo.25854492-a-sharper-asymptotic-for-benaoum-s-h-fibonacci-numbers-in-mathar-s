@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "A sharper asymptotic for Benaoum's h-Fibonacci numbers in Mathar's recurrence conjecture"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2027-01-01"
+version: "5"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/mathar-2011-a165433-recurrence?version=5"
+license: "CC-BY-4.0"

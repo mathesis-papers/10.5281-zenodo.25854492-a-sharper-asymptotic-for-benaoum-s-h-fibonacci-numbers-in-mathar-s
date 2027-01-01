@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 90645,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "9cf56d7561d416eab7b9dc2a2ab5bbf2fc9ddf71f417e9aac45398c84fb22b22",
+      "sha256": "9cf56d7561d416eab7b9dc2a2ab5bbf2fc9ddf71f417e9aac45398c84fb22b22"
+    },
+    "source": {
+      "bytes": 12129,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "f7db6cd25d2165ab3e8c9b8dfe57244281bf1c56a9dded108a9881191c744160",
+      "sha256": "f7db6cd25d2165ab3e8c9b8dfe57244281bf1c56a9dded108a9881191c744160"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We reprove Mathar's conjectured recurrence for n >= 3 (OEIS A165433, revision 17, third Formula, 14 November 2011) using the elimination in the 6 November 2026 Trureturing proof (lines 71–132) and the 28 November 2026 Claude Code proof credited by Open Math Agents to the agchua account (lines 10–88). For Benaoum's h-Fibonacci numbers with h=2, the same elimination gives a recurrence that keeps any rational second parameter fixed. For the original sequence a Gaussian integral recovers the correction 121/(192 sqrt(n)) displayed by Kotesovec and gives the next term 16561/(73728 n) with relative error O(n^(-3/2)). Using Barry's transform and weighted paths, we derive the two continued fractions and the Hankel product recorded in A165433.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 5,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "03150b25ffad5ced1bebdca2efc8c05b484c1eca",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/03150b25ffad5ced1bebdca2efc8c05b484c1eca/D5/S1/Recurrence/MatharA165433.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 90645,
+      "sha256": "9cf56d7561d416eab7b9dc2a2ab5bbf2fc9ddf71f417e9aac45398c84fb22b22",
+      "url": "/api/v1/collected-papers/mathar-2011-a165433-recurrence/files/pdf?version=5"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2027-01-01T00:02:52.464259534Z",
+    "record": "mathar-2011-a165433-recurrence",
+    "repository_name": "10.5281-zenodo.25854492-a-sharper-asymptotic-for-benaoum-s-h-fibonacci-numbers-in-mathar-s",
+    "source": {
+      "bytes": 12129,
+      "sha256": "f7db6cd25d2165ab3e8c9b8dfe57244281bf1c56a9dded108a9881191c744160",
+      "url": "/api/v1/collected-papers/mathar-2011-a165433-recurrence/files/source?version=5"
+    },
+    "title": "A sharper asymptotic for Benaoum's h-Fibonacci numbers in Mathar's recurrence conjecture",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2027-01-01T00:02:52.464259534Z",
+        "revision": "5",
+        "version": 5,
+        "version_label": null
+      }
+    ],
+    "work": "mathar-2011-a165433-recurrence"
+  }
+}
